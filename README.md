@@ -28,23 +28,3 @@ This project demonstrates how to implement **Signup**, **Login**, and **Logout**
 | Language | Kotlin |
 
 ---
-
-## 🧩 Project Structure
-
-│
-├── domain/
-│ └── AuthState.kt # Sealed class representing authentication states
-│
-├── presentation/
-│ ├── navigation/
-│ │ └── AppNavigation.kt # All composable routes and navigation setup
-│ │
-│ ├── screens/
-│ │ ├── LoginScreen.kt # Login UI
-│ │ ├── SignupScreen.kt # Signup UI
-│ │ └── HomeScreen.kt # Home UI (with logout button)
-│ │
-│ └── viewmodel/
-│ └── AuthViewModel.kt # Handles FirebaseAuth logic and exposes AuthState
-│
-└── MainActivity.kt (entry point)
